@@ -4,6 +4,8 @@
 
 I write essays and notes on artificial intelligence, digital sovereignty, governance and human judgment. Each one starts from a concrete case and follows it until the real question shows up.
 
+Long enough in IT to have seen a few hype cycles come and go, which helps with the current one.
+
 ### Selected essays
 
 - [One model across forty borders – the hard part of sovereign AI](https://mguenther.nl/frontier/one-model-across-borders/)
@@ -14,4 +16,4 @@ I write essays and notes on artificial intelligence, digital sovereignty, govern
 
 More at [mguenther.nl](https://mguenther.nl): [essays](https://mguenther.nl/frontier/), [notes](https://mguenther.nl/notes/) and a [13-part series](https://mguenther.nl/series/) on digital sovereignty.
 
-Long enough in IT to have seen a few hype cycles come and go, which helps with the current one.
+Also in German: [Durchdacht.](https://mguenther.nl/de/)
