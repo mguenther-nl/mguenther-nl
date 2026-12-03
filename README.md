@@ -7,7 +7,7 @@ I write essays and notes on artificial intelligence, digital sovereignty, govern
 ### Selected essays
 
 - [One model across forty borders – the hard part of sovereign AI](https://mguenther.nl/frontier/one-model-across-borders/)
-- [Me, myself, AI – can anyone tell?]([LINK-ME-MYSELF-AI](https://mguenther.nl/frontier/me-myself-ai/)
+- [Me, myself, AI – can anyone tell?](https://mguenther.nl/frontier/me-myself-ai/)
 - [Five gates out of vendor lock-in](https://mguenther.nl/frontier/five-gates-out-of-vendor-lock-in/)
 - [Sovereignty has two axes, not one](https://mguenther.nl/frontier/five-gates-out-of-vendor-lock-in/)
 - [Don't be ridiculous. Actually, be – AI won't.](https://mguenther.nl/frontier/be-ridiculous/)
