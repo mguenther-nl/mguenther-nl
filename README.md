@@ -12,6 +12,6 @@ I write essays and notes on artificial intelligence, digital sovereignty, govern
 - [Sovereignty has two axes, not one](https://mguenther.nl/series/sovereignty-has-two-axes/)
 - [Don't be ridiculous. Actually, be – AI won't.](https://mguenther.nl/frontier/be-ridiculous/)
 
-More at [mguenther.nl](https://mguenther.nl): [essays](https://mguenther.nl/frontier/), [notes](https://mguenther.nl/notes/) and a [13-part series](https://mguenther.nl/series/) on digital sovereignty. Also on [LinkedIn](LINKEDIN-URL).
+More at [mguenther.nl](https://mguenther.nl): [essays](https://mguenther.nl/frontier/), [notes](https://mguenther.nl/notes/) and a [13-part series](https://mguenther.nl/series/) on digital sovereignty.
 
 Long enough in IT to have seen a few hype cycles come and go, which helps with the current one.
